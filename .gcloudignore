@@ -1,0 +1,6 @@
+.git/
+.gitignore
+README.md
+firebase.json
+node_modules/
+*.log
