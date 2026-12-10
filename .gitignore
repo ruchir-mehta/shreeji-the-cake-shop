@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+node_modules/
+.env*
+chrome_rec_profile/
+chrome_qa_profile/
